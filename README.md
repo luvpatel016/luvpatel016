@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/divider.svg?v=1" alt=""/></p
+<p align="center"><img src="assets/divider.svg?v=1" alt=""/></p>
 
 <p align="center">
   <img src="assets/tagline.svg" alt="Aspiring Software Engineer — CS Student at Queens College "/>
