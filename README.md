@@ -42,5 +42,5 @@
 <p>
   <img src="assets/fireworks.svg?v=1" alt=""/>
   <img src="assets/sword.svg" height="195" />
-  <img src="https://streak-stats.demolab.com/?user=luvpatel016&background=0A0A0A&border=FF0055&stroke=FF0055&ring=FF0055&fire=FF7A00&currStreakNum=FF7A00&currStreakLabel=FF0055&sideNums=FF0055&sideLabels=FF7A00&dates=9A9A9A&border_radius=12" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com/?user=luvpatel016&background=0A0A0A&border=FF0055&stroke=FF0055&ring=FF0055&fire=FF7A00&currStreakNum=FF7A00&currStreakLabel=FF0055&sideNums=FF0055&sideLabels=FF7A00&dates=9A9A9A&border_radius=12&v=2" alt="GitHub streak"/>
 </p>
