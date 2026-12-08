@@ -9,8 +9,8 @@
 ## 🌐 Socials:
 <p align="center">
   <a href="https://linkedin.com/in/luv-patel-395267299"><img src="assets/social-linkedin.svg" alt="LinkedIn"/></a>
-  <a href="YOUR_PORTFOLIO_URL"><img src="assets/social-portfolio.svg" alt="Portfolio"/></a>
-  <a href="https://leetcode.com/u/YOUR_USERNAME"><img src="assets/social-leetcode.svg" alt="LeetCode"/></a>
+  <a href="https://luv-patel-portfolio.vercel.app"><img src="assets/social-portfolio.svg" alt="Portfolio"/></a>
+  <a href="https://leetcode.com/u/luvpatel016"><img src="assets/social-leetcode.svg" alt="LeetCode"/></a>
 </p>
 
 ## 💻 Tech Stack:
